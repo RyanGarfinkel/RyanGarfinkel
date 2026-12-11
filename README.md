@@ -1,18 +1,44 @@
-<h1 align="center">Hi 👋, I'm Ryan Garfinkel</h1>
-<h3 align="center">A passionate software developer from the University of Central Florida</h3>
+<h1 align="center">Ryan Garfinkel</h1>
+<h3 align="center">CS PhD @ UCF | AI for Software Systems | Bridging Data with Scalable Solutions</h3>
 
-- 🔭 I’m currently working on [my portfolio](https://github.com/RyanGarfinkel/portfolio)
+I'm a Computer Science PhD student at UCF working on AI for software systems: pairing LLMs with formal reasoning so the code and infrastructure they produce can be checked and trusted.
 
-- 🌱 I’m currently learning **Docker, Firebase, TailwindCSS**
+- 🎓 ORCGS Doctoral Fellow at UCF
+- 🔬 LLMs + formal methods for trustworthy software
+- 🐧 Repairing unbootable Linux kernel configs (KBootRepair)
+- 🔐 Least-privilege access for CI/CD pipelines (PipelineSpec)
+- 🛡️ Guardrails for AI agents
+- 🎨 Building with DaFinkUI
 
-- 👨‍💻 All of my projects are available at [ryangarfinkel.dev](https://www.ryangarfinkel.dev/)
+## Tech Stack
 
-- 📫 How to reach me **ryan.garfinkel@gmail.com**
+![Python](https://img.shields.io/badge/Python--0969da?style=for-the-badge&logo=python) ![Git](https://img.shields.io/badge/Git--0969da?style=for-the-badge&logo=git) ![TypeScript](https://img.shields.io/badge/TypeScript--0969da?style=for-the-badge&logo=typescript) ![React](https://img.shields.io/badge/React--0969da?style=for-the-badge&logo=react) ![C](https://img.shields.io/badge/C--0969da?style=for-the-badge&logo=c) ![Docker](https://img.shields.io/badge/Docker--0969da?style=for-the-badge&logo=docker) ![Jupyter](https://img.shields.io/badge/Jupyter--0969da?style=for-the-badge&logo=jupyter) ![LangChain](https://img.shields.io/badge/LangChain--0969da?style=for-the-badge&logo=langchain) ![NumPy](https://img.shields.io/badge/NumPy--0969da?style=for-the-badge&logo=numpy) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions--0969da?style=for-the-badge&logo=githubactions) ![Storybook](https://img.shields.io/badge/Storybook--0969da?style=for-the-badge&logo=storybook) ![MongoDB](https://img.shields.io/badge/MongoDB--0969da?style=for-the-badge&logo=mongodb)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ryan-garfinkel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ryangarfinkel" height="30" width="40" /></a>
-</p>
+<p align="center">![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RyanGarfinkel&theme=github&show_icons=true)</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+## Featured Projects
+
+### KConfLLMRepair
+KBootRepair is an agentic AI tool designed to repair Linux kernel configurations that don't boot.
+
+**Tech:** Jupyter Notebook
+[📁 Repository](https://github.com/RyanGarfinkel/KConfLLMRepair)
+
+### PipelineSpec
+No description provided
+
+**Tech:** Jupyter Notebook
+[📁 Repository](https://github.com/RyanGarfinkel/PipelineSpec)
+
+### DaFinkUI
+No description provided
+
+**Tech:** TypeScript
+[📁 Repository](https://github.com/RyanGarfinkel/DaFinkUI)
+
+
+## Connect With Me
+
+<p align="center">[github](https://github.com/RyanGarfinkel) | [linkedin](https://www.linkedin.com/in/ryan-garfinkel/) | [Website](https://ryangarfinkel.dev)</p>
+
+---
